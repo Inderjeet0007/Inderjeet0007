@@ -34,8 +34,6 @@ Engineer with **7+ years across SaaS**: automation, debugging, solution engineer
 
 Currently a **Solution Engineer** at [TestMu AI (formerly LambdaTest)](https://www.lambdatest.com), running technical discovery and PoCs so enterprise teams get real value out of complex testing infrastructure. Before that: SailPoint, BrowserStack, Directi.
 
-Founding Engineering Manager at [PromptCue](https://promptcue.com): an AI platform for multi-LLM interaction, built from zero to launch with a **16-engineer team**.
-
 `📍 Mumbai, India`
 
   </td>
